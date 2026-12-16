@@ -38,7 +38,7 @@ Resources:
               StringLike:
                 'token.actions.githubusercontent.com:sub':
                   # Find this under repository > Actions > OIDC.
-                  - 'repo:Sreejit12345@104053831/streaming_cdc_aws_data_engineering_project@1483857824:*'
+                  
                   - !Sub 'repo:${GitHubRepository}:ref:refs/heads/*'
 
            # Allows cloudformation to assume this IAM role, to create other stacks
